@@ -4,6 +4,7 @@
 
 <p align="center">
 <a href="https://github.com/orkbill/ORKBill/releases/latest/download/ORKBill.exe"><b>⬇ Download ORKBill.exe</b></a> ·
+<a href="https://orkbill.com/en/"><b>Website: orkbill.com</b></a> ·
 <a href="#how-to-use-it">How to use it</a> ·
 <a href="https://ko-fi.com/orkbill">Buy the ork a drink 🍺</a> ·
 <a href="#ภาษาไทย">ภาษาไทย</a>
@@ -102,14 +103,14 @@ All names and numbers in these pictures are made up.
 
 ## Did ORKBill help you?
 
-ORKBill is free and will stay free. If it saved you a lot of time, or helped you get paid, please consider [buying the ork a drink on Ko-fi](https://ko-fi.com/orkbill). Every drink helps keep the app going and goes toward giving ORKBill its own website.
+ORKBill is free and will stay free. If it saved you a lot of time, or helped you get paid, please consider [buying the ork a drink on Ko-fi](https://ko-fi.com/orkbill). Every drink helps keep the app going and helps pay for [orkbill.com](https://orkbill.com/en/).
 
 No money to spare? Telling one freelancer friend about it helps a lot too. Cheers! 🍺
 
 ## Terms of use
 
 - ORKBill is free to use, for personal and paid work.
-- Please do not modify it, sell it or pass the file on. Share the [official download link](https://github.com/orkbill/ORKBill/releases/latest) instead.
+- Please do not modify it, sell it or pass the file on. Share the official site, [orkbill.com](https://orkbill.com/en/), instead.
 - The app is provided "as is". Check your documents and amounts before you send them. The developer is not liable for any damage that comes from using the app.
 
 © 2026 ORKBill
@@ -120,7 +121,7 @@ No money to spare? Telling one freelancer friend about it helps a lot too. Cheer
 
 **เสนอราคา วางบิล รับเงิน** ORKBill คือโปรแกรม Windows ใช้ฟรี ที่พาฟรีแลนซ์ไปตั้งแต่ใบเสนอราคาจนถึงใบเสร็จ ทำเอกสารได้ทั้งภาษาไทยและอังกฤษ ไฟล์เดียวจบ ไม่ต้องติดตั้ง ไม่ต้องสมัคร ไม่มีค่าสมาชิก
 
-**[⬇ ดาวน์โหลด ORKBill.exe](https://github.com/orkbill/ORKBill/releases/latest/download/ORKBill.exe)** · [สนับสนุนบน Ko-fi 🍺](https://ko-fi.com/orkbill)
+**[⬇ ดาวน์โหลด ORKBill.exe](https://github.com/orkbill/ORKBill/releases/latest/download/ORKBill.exe)** · **[เว็บไซต์: orkbill.com](https://orkbill.com)** · [สนับสนุนบน Ko-fi 🍺](https://ko-fi.com/orkbill)
 
 ## แนวคิด
 
@@ -201,14 +202,14 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 
 ## ORKBill ช่วยคุณได้ไหม?
 
-ORKBill ใช้ฟรี และจะฟรีต่อไป ถ้าโปรแกรมช่วยคุณได้เยอะ ช่วยประหยัดเวลา หรือช่วยให้ได้รับเงินง่ายขึ้น ฝาก[เลี้ยงอ๊อกซักแก้วบน Ko-fi](https://ko-fi.com/orkbill) ด้วยนะครับ ทุกแก้วช่วยให้โปรแกรมเดินต่อ และช่วยให้ ORKBill มีเว็บไซต์ของตัวเอง
+ORKBill ใช้ฟรี และจะฟรีต่อไป ถ้าโปรแกรมช่วยคุณได้เยอะ ช่วยประหยัดเวลา หรือช่วยให้ได้รับเงินง่ายขึ้น ฝาก[เลี้ยงอ๊อกซักแก้วบน Ko-fi](https://ko-fi.com/orkbill) ด้วยนะครับ ทุกแก้วช่วยให้โปรแกรมเดินต่อ และช่วยค่าใช้จ่ายของเว็บ [orkbill.com](https://orkbill.com)
 
 ไม่สะดวกสนับสนุนเป็นเงินก็ไม่เป็นไร แค่บอกต่อเพื่อนฟรีแลนซ์สักคนก็ช่วยได้มากแล้วครับ 🍺
 
 ## เงื่อนไขการใช้งาน
 
 - ORKBill ใช้ฟรี ทั้งงานส่วนตัวและงานที่มีรายได้
-- ห้ามดัดแปลง ขาย หรือนำไฟล์ไปแจกต่อ กรุณาแชร์[ลิงก์ทางการ](https://github.com/orkbill/ORKBill/releases/latest)แทน
+- ห้ามดัดแปลง ขาย หรือนำไฟล์ไปแจกต่อ กรุณาแชร์เว็บทางการ [orkbill.com](https://orkbill.com) แทน
 - โปรแกรมให้ใช้ตามสภาพที่เป็นอยู่ โปรดตรวจสอบเอกสารและยอดเงินก่อนส่งทุกครั้ง ผู้พัฒนาไม่รับผิดชอบต่อความเสียหายจากการใช้งาน
 
 © 2026 ORKBill
