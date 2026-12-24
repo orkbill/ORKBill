@@ -27,7 +27,6 @@ You type the customer and the items once. Each next document is made from the on
 - **Your data is yours.** Customers, prices and income stay on your own computer, not on our server. There is no server and no account.
 - **Your documents should look as good as your work.** Clean layouts, your logo, your colour, and a live preview while you type.
 - **Paperwork should be simple.** If you can fill in a form, you can use ORKBill.
-- **Business software can have a face.** Ours has tusks and a mug.
 
 ## Who is it for?
 
@@ -131,7 +130,6 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 - **ข้อมูลของคุณเป็นของคุณ** ลูกค้า ราคา และรายได้อยู่ในเครื่องของคุณเอง เราไม่มีเซิร์ฟเวอร์และไม่มีระบบบัญชีผู้ใช้
 - **เอกสารควรดูดีเท่ากับงานของคุณ** หน้าตาสะอาด ใส่โลโก้และสีของคุณได้ เห็นตัวอย่างทันทีที่พิมพ์
 - **งานเอกสารควรง่าย** กรอกฟอร์มเป็น ก็ใช้ ORKBill เป็น
-- **โปรแกรมธุรกิจก็มีคาแรกเตอร์ได้** ของเรามีเขี้ยวและถือแก้วเบียร์
 
 ## เหมาะกับใคร
 
