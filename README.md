@@ -5,7 +5,7 @@
 <p align="center">
 <a href="https://github.com/orkbill/ORKBill/releases/latest/download/ORKBill.exe"><b>⬇ Download ORKBill.exe</b></a> ·
 <a href="#how-to-use-it">How to use it</a> ·
-<a href="https://ko-fi.com/orkbill">Buy the ork a mug 🍺</a> ·
+<a href="https://ko-fi.com/orkbill">Buy the ork a drink 🍺</a> ·
 <a href="#ภาษาไทย">ภาษาไทย</a>
 </p>
 
@@ -103,7 +103,7 @@ All names and numbers in these pictures are made up.
 
 ## Did ORKBill help you?
 
-ORKBill is free and will stay free. If it saved you a lot of time, or helped you get paid, please consider [buying the ork a mug on Ko-fi](https://ko-fi.com/orkbill). Every mug helps keep the app going and goes toward giving ORKBill its own website.
+ORKBill is free and will stay free. If it saved you a lot of time, or helped you get paid, please consider [buying the ork a drink on Ko-fi](https://ko-fi.com/orkbill). Every drink helps keep the app going and goes toward giving ORKBill its own website.
 
 No money to spare? Telling one freelancer friend about it helps a lot too. Cheers! 🍺
 
