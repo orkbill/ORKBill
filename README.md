@@ -106,6 +106,14 @@ ORKBill is free and will stay free. If it saved you a lot of time, or helped you
 
 No money to spare? Telling one freelancer friend about it helps a lot too. Cheers! 🍺
 
+## Terms of use
+
+- ORKBill is free to use, for personal and paid work.
+- Please do not modify it, sell it or pass the file on. Share the [official download link](https://github.com/orkbill/ORKBill/releases/latest) instead.
+- The app is provided "as is". Check your documents and amounts before you send them. The developer is not liable for any damage that comes from using the app.
+
+© 2026 ORKBill
+
 ---
 
 # ภาษาไทย
@@ -196,3 +204,11 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 ORKBill ใช้ฟรี และจะฟรีต่อไป ถ้าโปรแกรมช่วยคุณได้เยอะ ช่วยประหยัดเวลา หรือช่วยให้ได้รับเงินง่ายขึ้น ฝาก[เลี้ยงอ๊อกซักแก้วบน Ko-fi](https://ko-fi.com/orkbill) ด้วยนะครับ ทุกแก้วช่วยให้โปรแกรมเดินต่อ และช่วยให้ ORKBill มีเว็บไซต์ของตัวเอง
 
 ไม่สะดวกสนับสนุนเป็นเงินก็ไม่เป็นไร แค่บอกต่อเพื่อนฟรีแลนซ์สักคนก็ช่วยได้มากแล้วครับ 🍺
+
+## เงื่อนไขการใช้งาน
+
+- ORKBill ใช้ฟรี ทั้งงานส่วนตัวและงานที่มีรายได้
+- ห้ามดัดแปลง ขาย หรือนำไฟล์ไปแจกต่อ กรุณาแชร์[ลิงก์ทางการ](https://github.com/orkbill/ORKBill/releases/latest)แทน
+- โปรแกรมให้ใช้ตามสภาพที่เป็นอยู่ โปรดตรวจสอบเอกสารและยอดเงินก่อนส่งทุกครั้ง ผู้พัฒนาไม่รับผิดชอบต่อความเสียหายจากการใช้งาน
+
+© 2026 ORKBill
