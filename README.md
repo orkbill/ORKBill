@@ -1,16 +1,200 @@
-## Hi there 👋
+<p align="center"><img src="images/cover.png" alt="ORKBill: free invoices, forged for freelancers"></p>
 
-<!--
-**orkbill/ORKBill** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Quote it. Bill it. Get paid.</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+<a href="https://github.com/orkbill/ORKBill/releases/latest/download/ORKBill.exe"><b>⬇ Download ORKBill.exe</b></a> ·
+<a href="#how-to-use-it">How to use it</a> ·
+<a href="https://ko-fi.com/orkbill">Buy the ork a mug 🍺</a> ·
+<a href="#ภาษาไทย">ภาษาไทย</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ORKBill is a free Windows app that takes freelancers from quotation to receipt, in Thai and English. One file, no installation, no sign-up, no subscription.
+
+## The idea
+
+Freelance work has two halves. One is the work you love. The other is the paperwork that gets you paid: the quotation, the invoice, the receipt, and remembering who still owes you.
+
+ORKBill exists to make the second half small. It follows a job the way it really happens:
+
+**Quotation → Billing note (optional) → Invoice → Receipt**
+
+You type the customer and the items once. Each next document is made from the one before it, so nothing is typed twice and the numbers stay the same.
+
+## What the ork believes in
+
+- **Getting paid should not cost you a subscription.** ORKBill is free: no trial, no locked features.
+- **Your data is yours.** Customers, prices and income stay on your own computer, not on our server. There is no server and no account.
+- **Your documents should look as good as your work.** Clean layouts, your logo, your colour, and a live preview while you type.
+- **Paperwork should be simple.** If you can fill in a form, you can use ORKBill.
+- **Business software can have a face.** Ours has tusks and a mug.
+
+## Who is it for?
+
+**A good fit**
+- Freelancers: designers, 3D artists, illustrators, photographers, video editors, developers, writers and others who bill by the job
+- Small studios and one-person businesses
+- People who work with both Thai and international clients
+- Anyone who now makes invoices in Word or Excel and wants to see what is unpaid
+
+**Not a fit, for now**
+- Businesses that must issue Thai tax invoices (ใบกำกับภาษี): ORKBill does not make them
+- Teams that need to work on the same data at the same time
+- Anyone who needs full accounting, stock or payroll
+- Mac, Linux and phones: ORKBill runs on Windows only
+
+## What it does
+
+| | |
+|---|---|
+| ![Overview](images/showcase-1-overview.png) | ![Editor with live preview](images/showcase-2-editor.png) |
+| ![Three document styles](images/showcase-3-documents.png) | ![Statistics](images/showcase-4-statistics.png) |
+
+- Quotations, billing notes, invoices and receipts
+- Three document styles, in Thai or English, with your logo, signature and stamp
+- Export to PDF, PNG or JPEG, print, or prepare an email
+- Installments, discounts, VAT and withholding tax
+- Receivables, revenue, work in hand and win rate at a glance
+- Contact book and item catalog, so you do not type things twice
+- Backup to a folder you choose, and an optional PIN lock
+
+## How to use it
+
+### Open it the first time
+
+1. [Download ORKBill.exe](https://github.com/orkbill/ORKBill/releases/latest/download/ORKBill.exe) and put it anywhere you like.
+2. Double-click it. There is nothing to install.
+3. If Windows shows **"Windows protected your PC"**: the app is not code-signed yet, so Windows does not know it. If you downloaded it from this page and trust it, choose **More info → Run anyway**.
+
+You need Windows 10 or 11 with the Microsoft WebView2 Runtime (already included in Windows 11).
+
+### From quote to paid in 7 steps
+
+**1. Set up your business.** Enter your name; the rest is optional. Press **Next** for logo, bank account and backup.
+![Step 1](images/howto-1-setup.png)
+
+**2. Start a quotation.** On the Overview page, press **+ Quotation**.
+![Step 2](images/howto-2-new.png)
+
+**3. Fill it in.** Pick or type the customer, add items and prices, then **Save**. The preview updates as you type.
+![Step 3](images/howto-3-fill.png)
+
+**4. Send it.** Press **Export** to save a PDF or image, print, or send by email.
+![Step 4](images/howto-4-send.png)
+
+**5. Client said yes?** Press **Proceed** and choose **Invoice**. The customer and items are copied.
+![Step 5](images/howto-5-invoice.png)
+
+**6. Got paid?** On the invoice, press **Issue receipt**, check the payment details and **Save**.
+![Step 6](images/howto-6-receipt.png)
+
+**7. Chase the unpaid.** Open **Receivables** to see what is owed, and press **Remind** to prepare a reminder email.
+![Step 7](images/howto-7-unpaid.png)
+
+All names and numbers in these pictures are made up.
+
+### Your data and backups
+
+- Everything is saved in `Documents\ORKBill\Data` on your computer. If Windows syncs your Documents folder with OneDrive, this folder is synced too.
+- Turn on backup in **Settings** and choose a folder, for example on another drive or in a cloud folder.
+- To update, replace the old ORKBill.exe with the new one. Your data is kept.
+- ORKBill works offline. It goes online only for things that need it, such as looking up an exchange rate for a foreign-currency document.
+- Always check amounts and tax before you send a document. ORKBill helps with the paperwork; it is not tax advice.
+
+## Did ORKBill help you?
+
+ORKBill is free and will stay free. If it saved you a lot of time, or helped you get paid, please consider [buying the ork a mug on Ko-fi](https://ko-fi.com/orkbill). Every mug helps keep the app going and goes toward giving ORKBill its own website.
+
+No money to spare? Telling one freelancer friend about it helps a lot too. Cheers! 🍺
+
+---
+
+# ภาษาไทย
+
+**เสนอราคา วางบิล รับเงิน** ORKBill คือโปรแกรม Windows ใช้ฟรี ที่พาฟรีแลนซ์ไปตั้งแต่ใบเสนอราคาจนถึงใบเสร็จ ทำเอกสารได้ทั้งภาษาไทยและอังกฤษ ไฟล์เดียวจบ ไม่ต้องติดตั้ง ไม่ต้องสมัคร ไม่มีค่าสมาชิก
+
+**[⬇ ดาวน์โหลด ORKBill.exe](https://github.com/orkbill/ORKBill/releases/latest/download/ORKBill.exe)** · [สนับสนุนบน Ko-fi 🍺](https://ko-fi.com/orkbill)
+
+## แนวคิด
+
+งานฟรีแลนซ์มีสองครึ่ง ครึ่งแรกคืองานที่เรารัก อีกครึ่งคือเอกสารที่ทำให้เราได้เงิน ทั้งใบเสนอราคา ใบแจ้งหนี้ ใบเสร็จ และการจำให้ได้ว่าใครยังไม่จ่าย
+
+ORKBill เกิดมาเพื่อทำให้ครึ่งหลังเล็กลง โดยเดินตามลำดับงานจริง:
+
+**ใบเสนอราคา → ใบวางบิล (ถ้าต้องใช้) → ใบแจ้งหนี้ → ใบเสร็จ**
+
+กรอกข้อมูลลูกค้าและรายการครั้งเดียว เอกสารใบถัดไปสร้างต่อจากใบก่อนหน้า ไม่ต้องพิมพ์ซ้ำ ตัวเลขตรงกันทุกใบ
+
+## สิ่งที่อ๊อกเชื่อ
+
+- **การเก็บเงินค่าจ้างไม่ควรต้องเสียค่าสมาชิก** ORKBill ใช้ฟรี ไม่มีช่วงทดลอง ไม่มีฟังก์ชันที่ล็อกไว้
+- **ข้อมูลของคุณเป็นของคุณ** ลูกค้า ราคา และรายได้อยู่ในเครื่องของคุณเอง เราไม่มีเซิร์ฟเวอร์และไม่มีระบบบัญชีผู้ใช้
+- **เอกสารควรดูดีเท่ากับงานของคุณ** หน้าตาสะอาด ใส่โลโก้และสีของคุณได้ เห็นตัวอย่างทันทีที่พิมพ์
+- **งานเอกสารควรง่าย** กรอกฟอร์มเป็น ก็ใช้ ORKBill เป็น
+- **โปรแกรมธุรกิจก็มีคาแรกเตอร์ได้** ของเรามีเขี้ยวและถือแก้วเบียร์
+
+## เหมาะกับใคร
+
+**เหมาะกับ**
+- ฟรีแลนซ์ที่คิดเงินเป็นงาน เช่น นักออกแบบ ศิลปิน 3D นักวาด ช่างภาพ คนตัดต่อ นักพัฒนา นักเขียน
+- สตูดิโอเล็กและกิจการที่ทำคนเดียว
+- คนที่มีลูกค้าทั้งไทยและต่างประเทศ
+- คนที่ยังทำใบแจ้งหนี้ใน Word หรือ Excel และอยากเห็นว่ามียอดไหนค้างอยู่
+
+**ยังไม่เหมาะกับ**
+- กิจการที่ต้องออกใบกำกับภาษี เพราะ ORKBill ยังออกไม่ได้
+- ทีมที่ต้องใช้ข้อมูลชุดเดียวกันพร้อมกันหลายคน
+- คนที่ต้องการระบบบัญชีเต็มรูปแบบ สต็อก หรือเงินเดือน
+- Mac, Linux และมือถือ เพราะใช้ได้บน Windows เท่านั้น
+
+## ทำอะไรได้บ้าง
+
+- ใบเสนอราคา ใบวางบิล ใบแจ้งหนี้ และใบเสร็จ
+- รูปแบบเอกสาร 3 แบบ ภาษาไทยหรืออังกฤษ ใส่โลโก้ ลายเซ็น และตราประทับได้
+- ส่งออกเป็น PDF, PNG หรือ JPEG สั่งพิมพ์ หรือเตรียมอีเมล
+- แบ่งงวด ส่วนลด VAT และหัก ณ ที่จ่าย
+- ดูยอดค้างรับ รายได้ งานในมือ และอัตราปิดงานได้ทันที
+- สมุดรายชื่อและรายการสินค้า ไม่ต้องพิมพ์ซ้ำ
+- สำรองข้อมูลไปยังโฟลเดอร์ที่เลือก และล็อกด้วย PIN ได้
+
+## วิธีใช้งาน
+
+### เปิดครั้งแรก
+
+1. [ดาวน์โหลด ORKBill.exe](https://github.com/orkbill/ORKBill/releases/latest/download/ORKBill.exe) แล้ววางไว้ที่ไหนก็ได้
+2. ดับเบิลคลิกเปิดได้เลย ไม่ต้องติดตั้ง
+3. ถ้า Windows ขึ้นว่า **"Windows protected your PC"** เป็นเพราะโปรแกรมยังไม่ได้ลงลายเซ็นดิจิทัล Windows จึงยังไม่รู้จัก ถ้าดาวน์โหลดจากหน้านี้และเชื่อถือไฟล์ ให้กด **More info → Run anyway**
+
+ใช้กับ Windows 10 หรือ 11 ที่มี Microsoft WebView2 Runtime (Windows 11 มีมาให้แล้ว)
+
+### จากใบเสนอราคาจนได้รับเงิน ใน 7 ขั้นตอน
+
+**1. ตั้งค่ากิจการ** ใส่ชื่อของคุณ ช่องอื่นไม่บังคับ กด **ถัดไป** เพื่อใส่โลโก้ บัญชีธนาคาร และตั้งค่าสำรองข้อมูล
+
+**2. เริ่มใบเสนอราคา** ที่หน้ารวม กด **+ ใบเสนอราคา**
+
+**3. กรอกข้อมูล** เลือกหรือพิมพ์ชื่อลูกค้า ใส่รายการและราคา แล้วกด **บันทึก** ตัวอย่างด้านขวาเปลี่ยนตามที่พิมพ์
+
+**4. ส่งให้ลูกค้า** กด **ส่งออก** เพื่อบันทึกเป็น PDF หรือรูปภาพ พิมพ์ หรือส่งทางอีเมล
+
+**5. ลูกค้าตกลงแล้ว?** กด **ดำเนินการต่อ** แล้วเลือก **ใบแจ้งหนี้** ข้อมูลลูกค้าและรายการจะตามไปให้
+
+**6. ได้รับเงินแล้ว?** ที่ใบแจ้งหนี้ กด **ออกใบเสร็จ** ตรวจข้อมูลการรับชำระเงิน แล้วกด **บันทึก**
+
+**7. ติดตามยอดค้าง** เปิด **ยอดค้างรับ** เพื่อดูว่าใครค้างชำระ แล้วกด **แจ้งเตือนชำระ** เพื่อเตรียมอีเมลเตือน
+
+ดูภาพประกอบแต่ละขั้นได้ใน[ส่วนภาษาอังกฤษด้านบน](#from-quote-to-paid-in-7-steps) ชื่อและตัวเลขในภาพเป็นข้อมูลสมมุติทั้งหมด
+
+### ข้อมูลและการสำรอง
+
+- ข้อมูลทั้งหมดเก็บที่ `Documents\ORKBill\Data` ในเครื่องของคุณ ถ้า Windows ซิงก์โฟลเดอร์ Documents กับ OneDrive โฟลเดอร์นี้จะถูกซิงก์ด้วย
+- เปิดการสำรองข้อมูลได้ใน **ตั้งค่า** แล้วเลือกโฟลเดอร์ เช่น ไดรฟ์อื่นหรือโฟลเดอร์คลาวด์
+- เมื่อมีเวอร์ชันใหม่ ให้นำ ORKBill.exe ไฟล์ใหม่มาแทนไฟล์เดิม ข้อมูลยังอยู่ครบ
+- ORKBill ใช้งานแบบออฟไลน์ได้ จะต่ออินเทอร์เน็ตเฉพาะเรื่องที่จำเป็น เช่น ดึงอัตราแลกเปลี่ยนของเอกสารสกุลเงินต่างประเทศ
+- ตรวจยอดเงินและภาษีก่อนส่งเอกสารทุกครั้ง ORKBill ช่วยเรื่องงานเอกสาร ไม่ใช่คำแนะนำด้านภาษี
+
+## ORKBill ช่วยคุณได้ไหม?
+
+ORKBill ใช้ฟรี และจะฟรีต่อไป ถ้าโปรแกรมช่วยคุณได้เยอะ ช่วยประหยัดเวลา หรือช่วยให้ได้รับเงินง่ายขึ้น ฝาก[เลี้ยงอ๊อกซักแก้วบน Ko-fi](https://ko-fi.com/orkbill) ด้วยนะครับ ทุกแก้วช่วยให้โปรแกรมเดินต่อ และช่วยให้ ORKBill มีเว็บไซต์ของตัวเอง
+
+ไม่สะดวกสนับสนุนเป็นเงินก็ไม่เป็นไร แค่บอกต่อเพื่อนฟรีแลนซ์สักคนก็ช่วยได้มากแล้วครับ 🍺
