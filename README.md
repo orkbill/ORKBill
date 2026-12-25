@@ -54,7 +54,9 @@ You type the customer and the items once. Each next document is made from the on
 - Three document styles, in Thai or English, with your logo, signature and stamp
 - Export to PDF, PNG or JPEG, print, or prepare an email
 - Installments, discounts, VAT and withholding tax
+- Baht, US dollars, euros and pounds; income in other currencies is also shown in baht
 - Receivables, revenue, work in hand and win rate at a glance
+- Export your income to a CSV file for Excel, by year and by business
 - Contact book and item catalog, so you do not type things twice
 - Backup to a folder you choose, and an optional PIN lock
 
@@ -97,8 +99,8 @@ All names and numbers in these pictures are made up.
 
 - Everything is saved in `Documents\ORKBill\Data` on your computer. If Windows syncs your Documents folder with OneDrive, this folder is synced too.
 - Turn on backup in **Settings** and choose a folder, for example on another drive or in a cloud folder.
-- To update, replace the old ORKBill.exe with the new one. Your data is kept.
-- ORKBill works offline. It goes online only for things that need it, such as looking up an exchange rate for a foreign-currency document.
+- To update, replace the old ORKBill.exe with the new one. Your data is kept. **Settings → Program → Check for a new version** tells you when there is one.
+- ORKBill works offline. It goes online only for things that need it, such as looking up an exchange rate for a foreign-currency document, or checking for a new version when you press the button.
 - Always check amounts and tax before you send a document. ORKBill helps with the paperwork; it is not tax advice.
 
 ## Did ORKBill help you?
@@ -160,7 +162,9 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 - รูปแบบเอกสาร 3 แบบ ภาษาไทยหรืออังกฤษ ใส่โลโก้ ลายเซ็น และตราประทับได้
 - ส่งออกเป็น PDF, PNG หรือ JPEG สั่งพิมพ์ หรือเตรียมอีเมล
 - แบ่งงวด ส่วนลด VAT และหัก ณ ที่จ่าย
+- เงินบาท ดอลลาร์สหรัฐ ยูโร และปอนด์ รายได้สกุลอื่นแปลงเป็นเงินบาทให้ด้วย
 - ดูยอดค้างรับ รายได้ งานในมือ และอัตราปิดงานได้ทันที
+- ส่งออกรายได้เป็นไฟล์ CSV เปิดใน Excel ได้ เลือกปีและกิจการได้
 - สมุดรายชื่อและรายการสินค้า ไม่ต้องพิมพ์ซ้ำ
 - สำรองข้อมูลไปยังโฟลเดอร์ที่เลือก และล็อกด้วย PIN ได้
 
@@ -196,8 +200,8 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 
 - ข้อมูลทั้งหมดเก็บที่ `Documents\ORKBill\Data` ในเครื่องของคุณ ถ้า Windows ซิงก์โฟลเดอร์ Documents กับ OneDrive โฟลเดอร์นี้จะถูกซิงก์ด้วย
 - เปิดการสำรองข้อมูลได้ใน **ตั้งค่า** แล้วเลือกโฟลเดอร์ เช่น ไดรฟ์อื่นหรือโฟลเดอร์คลาวด์
-- เมื่อมีเวอร์ชันใหม่ ให้นำ ORKBill.exe ไฟล์ใหม่มาแทนไฟล์เดิม ข้อมูลยังอยู่ครบ
-- ORKBill ใช้งานแบบออฟไลน์ได้ จะต่ออินเทอร์เน็ตเฉพาะเรื่องที่จำเป็น เช่น ดึงอัตราแลกเปลี่ยนของเอกสารสกุลเงินต่างประเทศ
+- เมื่อมีเวอร์ชันใหม่ ให้นำ ORKBill.exe ไฟล์ใหม่มาแทนไฟล์เดิม ข้อมูลยังอยู่ครบ กดดูได้ที่ **ตั้งค่า → โปรแกรม → เช็คเวอร์ชันใหม่**
+- ORKBill ใช้งานแบบออฟไลน์ได้ จะต่ออินเทอร์เน็ตเฉพาะเรื่องที่จำเป็น เช่น ดึงอัตราแลกเปลี่ยนของเอกสารสกุลเงินต่างประเทศ หรือตรวจหาเวอร์ชันใหม่เมื่อคุณกดปุ่ม
 - ตรวจยอดเงินและภาษีก่อนส่งเอกสารทุกครั้ง ORKBill ช่วยเรื่องงานเอกสาร ไม่ใช่คำแนะนำด้านภาษี
 
 ## ORKBill ช่วยคุณได้ไหม?
