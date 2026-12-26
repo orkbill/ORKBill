@@ -1,4 +1,4 @@
-<p align="center"><img src="images/cover.png" alt="ORKBill: free invoices, forged for freelancers"></p>
+<p align="center"><img src="images/cover.png" alt="ORKBill: free quotes, invoices and receipts for freelancers and small shops"></p>
 
 <h3 align="center">Quote it. Bill it. Get paid.</h3>
 
@@ -10,7 +10,7 @@
 <a href="#ภาษาไทย">ภาษาไทย</a>
 </p>
 
-ORKBill is a free Windows app that takes freelancers from quotation to receipt, in Thai and English. One file, no installation, no sign-up, no subscription.
+ORKBill is a free Windows app that takes freelancers and small shops from quotation to receipt, in Thai and English. One file, no installation, no sign-up, no subscription.
 
 ## The idea
 
@@ -18,7 +18,7 @@ Freelance work has two halves. One is the work you love. The other is the paperw
 
 ORKBill exists to make the second half small. It follows a job the way it really happens:
 
-**Quotation → Billing note (optional) → Invoice → Receipt**
+**Quotation → Delivery note (optional) → Billing note (optional) → Invoice → Receipt**
 
 You type the customer and the items once. Each next document is made from the one before it, so nothing is typed twice and the numbers stay the same.
 
@@ -33,6 +33,7 @@ You type the customer and the items once. Each next document is made from the on
 
 **A good fit**
 - Freelancers: designers, 3D artists, illustrators, photographers, video editors, developers, writers and others who bill by the job
+- Small shops, online sellers and people who make things to order, when the customer asks for a quotation or delivery note
 - Small studios and one-person businesses
 - People who work with both Thai and international clients
 - Anyone who now makes invoices in Word or Excel and wants to see what is unpaid
@@ -40,7 +41,7 @@ You type the customer and the items once. Each next document is made from the on
 **Not a fit, for now**
 - Businesses that must issue Thai tax invoices (ใบกำกับภาษี): ORKBill does not make them
 - Teams that need to work on the same data at the same time
-- Anyone who needs full accounting, stock or payroll
+- Anyone who needs full accounting, stock, payroll or a cash register
 - Mac, Linux and phones: ORKBill runs on Windows only
 
 ## What it does
@@ -52,15 +53,16 @@ You type the customer and the items once. Each next document is made from the on
 
 - Quotations, billing notes, invoices and receipts
 - Delivery notes for goods, and work delivery notes for freelance work, in one or several deliveries
-- PromptPay QR with the amount filled in, on billing notes and invoices
+- PromptPay QR with the amount filled in, on billing notes and invoices, and the logos of 16 Thai banks
 - Three document styles, in Thai or English, with your logo, signature and stamp
 - Export to PDF, PNG or JPEG, print, or prepare an email
 - Installments, discounts, VAT and withholding tax
 - Baht, US dollars, euros and pounds; income in other currencies is also shown in baht
-- Receivables, revenue, work in hand and win rate at a glance
+- Receivables, revenue, work in hand and win rate at a glance, for each business on its own if you like
 - Export your income to a CSV file for Excel, by year and by business
 - Contact book and item catalog, so you do not type things twice
 - Backup to a folder you choose, and an optional PIN lock
+- Update inside the app with one button
 
 ## How to use it
 
@@ -97,10 +99,17 @@ You need Windows 10 or 11 with the Microsoft WebView2 Runtime (already included 
 
 All names and numbers in these pictures are made up.
 
+### More, when you need it
+
+- **Add a PromptPay QR** (for payments in Thai baht). Go to **Settings → Business → Payment channels**, enter your account and PromptPay number, then scan the test QR to check that it shows your name.
+- **Make a delivery note.** Open a quotation or invoice, press **Delivery Note** and enter what you send this time. For freelance work, change **Title** to Work Delivery Note. [How delivery notes work](https://orkbill.com/en/delivery-note/)
+- **Not paid yet?** The app asks before it puts your signature on an unpaid combined invoice and receipt. Choose **Leave it out**; once the document is set to paid, export it again and the signature appears.
+
 ### Your data and backups
 
 - Everything is saved in `Documents\ORKBill\Data` on your computer. If Windows syncs your Documents folder with OneDrive, this folder is synced too.
 - Turn on backup in **Settings** and choose a folder, for example on another drive or in a cloud folder.
+- New computer or new Windows? Open ORKBill, press **Restore my data** in the setup guide and pick the newest backup file.
 - To update, press **Settings → Program → Check for a new version**, then **Update now**. Your data is kept. From V2.01 or older, replace the old ORKBill.exe with the new one once; after that the button does it.
 - ORKBill works offline. It goes online only for things that need it, such as looking up an exchange rate for a foreign-currency document, or checking for a new version when you press the button.
 - Always check amounts and tax before you send a document. ORKBill helps with the paperwork; it is not tax advice.
@@ -123,7 +132,7 @@ No money to spare? Telling one freelancer friend about it helps a lot too. Cheer
 
 # ภาษาไทย
 
-**เสนอราคา วางบิล รับเงิน** ORKBill คือโปรแกรม Windows ใช้ฟรี ที่พาฟรีแลนซ์ไปตั้งแต่ใบเสนอราคาจนถึงใบเสร็จ ทำเอกสารได้ทั้งภาษาไทยและอังกฤษ ไฟล์เดียวจบ ไม่ต้องติดตั้ง ไม่ต้องสมัคร ไม่มีค่าสมาชิก
+**เสนอราคา วางบิล รับเงิน** ORKBill คือโปรแกรม Windows ใช้ฟรี ที่พาฟรีแลนซ์และร้านเล็กไปตั้งแต่ใบเสนอราคาจนถึงใบเสร็จ ทำเอกสารได้ทั้งภาษาไทยและอังกฤษ ไฟล์เดียวจบ ไม่ต้องติดตั้ง ไม่ต้องสมัคร ไม่มีค่าสมาชิก
 
 **[⬇ ดาวน์โหลด ORKBill.exe](https://github.com/orkbill/ORKBill/releases/latest/download/ORKBill.exe)** · **[เว็บไซต์: orkbill.com](https://orkbill.com)** · [สนับสนุนบน Ko-fi 🍺](https://ko-fi.com/orkbill)
 
@@ -133,7 +142,7 @@ No money to spare? Telling one freelancer friend about it helps a lot too. Cheer
 
 ORKBill เกิดมาเพื่อทำให้ครึ่งหลังเล็กลง โดยเดินตามลำดับงานจริง:
 
-**ใบเสนอราคา → ใบวางบิล (ถ้าต้องใช้) → ใบแจ้งหนี้ → ใบเสร็จ**
+**ใบเสนอราคา → ใบส่งสินค้า (ถ้าต้องใช้) → ใบวางบิล (ถ้าต้องใช้) → ใบแจ้งหนี้ → ใบเสร็จ**
 
 กรอกข้อมูลลูกค้าและรายการครั้งเดียว เอกสารใบถัดไปสร้างต่อจากใบก่อนหน้า ไม่ต้องพิมพ์ซ้ำ ตัวเลขตรงกันทุกใบ
 
@@ -148,6 +157,7 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 
 **เหมาะกับ**
 - ฟรีแลนซ์ที่คิดเงินเป็นงาน เช่น นักออกแบบ ศิลปิน 3D นักวาด ช่างภาพ คนตัดต่อ นักพัฒนา นักเขียน
+- ร้านเล็ก ร้านออนไลน์ และคนรับทำของตามสั่ง ที่ลูกค้าขอใบเสนอราคาหรือใบส่งสินค้า
 - สตูดิโอเล็กและกิจการที่ทำคนเดียว
 - คนที่มีลูกค้าทั้งไทยและต่างประเทศ
 - คนที่ยังทำใบแจ้งหนี้ใน Word หรือ Excel และอยากเห็นว่ามียอดไหนค้างอยู่
@@ -155,22 +165,23 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 **ยังไม่เหมาะกับ**
 - กิจการที่ต้องออกใบกำกับภาษี เพราะ ORKBill ยังออกไม่ได้
 - ทีมที่ต้องใช้ข้อมูลชุดเดียวกันพร้อมกันหลายคน
-- คนที่ต้องการระบบบัญชีเต็มรูปแบบ สต็อก หรือเงินเดือน
+- คนที่ต้องการระบบบัญชีเต็มรูปแบบ สต็อก เงินเดือน หรือเครื่องคิดเงินหน้าร้าน
 - Mac, Linux และมือถือ เพราะใช้ได้บน Windows เท่านั้น
 
 ## ทำอะไรได้บ้าง
 
 - ใบเสนอราคา ใบวางบิล ใบแจ้งหนี้ และใบเสร็จ
 - ใบส่งสินค้า และใบส่งมอบงาน ส่งครั้งเดียวหรือทยอยส่งก็ได้
-- QR พร้อมเพย์ที่ใส่ยอดให้แล้ว ในใบวางบิลและใบแจ้งหนี้
+- QR พร้อมเพย์ที่ใส่ยอดให้แล้ว ในใบวางบิลและใบแจ้งหนี้ พร้อมโลโก้ธนาคารไทย 16 แห่ง
 - รูปแบบเอกสาร 3 แบบ ภาษาไทยหรืออังกฤษ ใส่โลโก้ ลายเซ็น และตราประทับได้
 - ส่งออกเป็น PDF, PNG หรือ JPEG สั่งพิมพ์ หรือเตรียมอีเมล
 - แบ่งงวด ส่วนลด VAT และหัก ณ ที่จ่าย
 - เงินบาท ดอลลาร์สหรัฐ ยูโร และปอนด์ รายได้สกุลอื่นแปลงเป็นเงินบาทให้ด้วย
-- ดูยอดค้างรับ รายได้ งานในมือ และอัตราปิดงานได้ทันที
+- ดูยอดค้างรับ รายได้ งานในมือ และอัตราปิดงานได้ทันที แยกทีละกิจการได้
 - ส่งออกรายได้เป็นไฟล์ CSV เปิดใน Excel ได้ เลือกปีและกิจการได้
 - สมุดรายชื่อและรายการสินค้า ไม่ต้องพิมพ์ซ้ำ
 - สำรองข้อมูลไปยังโฟลเดอร์ที่เลือก และล็อกด้วย PIN ได้
+- อัปเดตในโปรแกรมได้ด้วยปุ่มเดียว
 
 ## วิธีใช้งาน
 
@@ -200,10 +211,17 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 
 ดูภาพประกอบแต่ละขั้นได้ใน[ส่วนภาษาอังกฤษด้านบน](#from-quote-to-paid-in-7-steps) ชื่อและตัวเลขในภาพเป็นข้อมูลสมมุติทั้งหมด
 
+### ทำเพิ่มได้ เมื่อต้องใช้
+
+- **ใส่ QR พร้อมเพย์** ไปที่ **ตั้งค่า → กิจการ → ช่องทางการรับชำระเงิน** ใส่บัญชีและเบอร์พร้อมเพย์ แล้วสแกน QR ทดสอบว่าขึ้นชื่อคุณ
+- **ออกใบส่งสินค้า หรือใบส่งมอบงาน** เปิดใบเสนอราคาหรือใบแจ้งหนี้ กด **ใบส่งสินค้า** แล้วใส่จำนวนที่ส่งครั้งนี้ งานฟรีแลนซ์เปลี่ยน **หัวเอกสาร** เป็นใบส่งมอบงาน [ดูวิธีใช้ใบส่งสินค้า](https://orkbill.com/delivery-note/)
+- **ยังไม่ได้เงิน จะใส่ลายเซ็นไหม** โปรแกรมถามก่อนใส่ลายเซ็นในใบแจ้งหนี้/ใบเสร็จแบบรวมใบเดียวที่ยังไม่ได้จ่าย กด **ไม่ใส่ลายเซ็น** ไว้ก่อน พอเปลี่ยนสถานะเป็นชำระแล้วและส่งออกอีกครั้ง ลายเซ็นจะขึ้นให้เอง
+
 ### ข้อมูลและการสำรอง
 
 - ข้อมูลทั้งหมดเก็บที่ `Documents\ORKBill\Data` ในเครื่องของคุณ ถ้า Windows ซิงก์โฟลเดอร์ Documents กับ OneDrive โฟลเดอร์นี้จะถูกซิงก์ด้วย
 - เปิดการสำรองข้อมูลได้ใน **ตั้งค่า** แล้วเลือกโฟลเดอร์ เช่น ไดรฟ์อื่นหรือโฟลเดอร์คลาวด์
+- เปลี่ยนคอมหรือลง Windows ใหม่ เปิด ORKBill แล้วกด **กู้คืนข้อมูล** ในหน้าตั้งค่าเริ่มต้น แล้วเลือกไฟล์สำรองที่วันที่ล่าสุด
 - อัปเดตโดยกด **ตั้งค่า → โปรแกรม → เช็คเวอร์ชันใหม่** แล้วกด **อัปเดตเลย** ข้อมูลยังอยู่ครบ ถ้าใช้ V2.01 หรือเก่ากว่า ครั้งนี้ให้เอาไฟล์ใหม่ไปแทนไฟล์เดิมก่อน หลังจากนั้นกดปุ่มได้เลย
 - ORKBill ใช้งานแบบออฟไลน์ได้ จะต่ออินเทอร์เน็ตเฉพาะเรื่องที่จำเป็น เช่น ดึงอัตราแลกเปลี่ยนของเอกสารสกุลเงินต่างประเทศ หรือตรวจหาเวอร์ชันใหม่เมื่อคุณกดปุ่ม
 - ตรวจยอดเงินและภาษีก่อนส่งเอกสารทุกครั้ง ORKBill ช่วยเรื่องงานเอกสาร ไม่ใช่คำแนะนำด้านภาษี
