@@ -70,7 +70,7 @@ You type the customer and the items once. Each next document is made from the on
 
 1. [Download ORKBill.exe](https://github.com/orkbill/ORKBill/releases/latest/download/ORKBill.exe) and put it anywhere you like.
 2. Double-click it. There is nothing to install.
-3. If Windows shows **"Windows protected your PC"**: the app is not code-signed yet, so Windows does not know it. If you downloaded it from this page and trust it, choose **More info → Run anyway**.
+3. If Windows shows **"Windows protected your PC"**: each new version is a file Windows does not know yet, so it warns first. If you downloaded it from this page and trust it, choose **More info → Run anyway**.
 
 You need Windows 10 or 11 with the Microsoft WebView2 Runtime (already included in Windows 11).
 
@@ -189,7 +189,7 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 
 1. [ดาวน์โหลด ORKBill.exe](https://github.com/orkbill/ORKBill/releases/latest/download/ORKBill.exe) แล้ววางไว้ที่ไหนก็ได้
 2. ดับเบิลคลิกเปิดได้เลย ไม่ต้องติดตั้ง
-3. ถ้า Windows ขึ้นว่า **"Windows protected your PC"** เป็นเพราะโปรแกรมยังไม่ได้ลงลายเซ็นดิจิทัล Windows จึงยังไม่รู้จัก ถ้าดาวน์โหลดจากหน้านี้และเชื่อถือไฟล์ ให้กด **More info → Run anyway**
+3. ถ้า Windows ขึ้นว่า **"Windows protected your PC"** เป็นเพราะไฟล์เวอร์ชันใหม่ Windows ยังไม่คุ้น จึงเตือนไว้ก่อน ถ้าดาวน์โหลดจากหน้านี้และเชื่อถือไฟล์ ให้กด **More info → Run anyway**
 
 ใช้กับ Windows 10 หรือ 11 ที่มี Microsoft WebView2 Runtime (Windows 11 มีมาให้แล้ว)
 
