@@ -52,6 +52,7 @@ You type the customer and the items once. Each next document is made from the on
 | ![Three document styles](images/showcase-3-documents.png) | ![Statistics](images/showcase-4-statistics.png) |
 
 - Quotations, billing notes, invoices and receipts
+- Thai tax invoices, credit notes and debit notes for VAT-registered businesses; purchase orders, payment vouchers and withholding tax certificates
 - Delivery notes for goods, and work delivery notes for freelance work, in one or several deliveries
 - PromptPay QR with the amount filled in, on billing notes and invoices, and the logos of 16 Thai banks
 - Three document styles, in Thai or English, with your logo, signature and stamp
@@ -76,10 +77,10 @@ You need Windows 10 or 11 with the Microsoft WebView2 Runtime (already included 
 
 ### From quote to paid in 7 steps
 
-**1. Set up your business.** Enter your name; the rest is optional. Press **Next** for logo, bank account and backup.
+**1. Set up your business.** Enter your name; the rest is optional. Press **Next** for your kind of business, logo, bank account and backup.
 ![Step 1](images/howto-1-setup.png)
 
-**2. Start a quotation.** On the Overview page, press **+ Quotation**.
+**2. Start a quotation.** Press **+ Create document** and choose **Quotation**.
 ![Step 2](images/howto-2-new.png)
 
 **3. Fill it in.** Pick or type the customer, add items and prices, then **Save**. The preview updates as you type.
@@ -88,7 +89,7 @@ You need Windows 10 or 11 with the Microsoft WebView2 Runtime (already included 
 **4. Send it.** Press **Export** to save a PDF or image, print, or send by email.
 ![Step 4](images/howto-4-send.png)
 
-**5. Client said yes?** Press **Proceed** and choose **Invoice**. The customer and items are copied.
+**5. Customer said yes?** Press **Proceed** and choose **Invoice**. The customer and items are copied.
 ![Step 5](images/howto-5-invoice.png)
 
 **6. Got paid?** On the invoice, press **Issue receipt**, check the payment details and **Save**.
@@ -171,6 +172,7 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 ## ทำอะไรได้บ้าง
 
 - ใบเสนอราคา ใบวางบิล ใบแจ้งหนี้ และใบเสร็จ
+- ใบกำกับภาษี ใบลดหนี้ และใบเพิ่มหนี้ สำหรับกิจการที่จด VAT พร้อมใบสั่งซื้อ ใบสำคัญจ่าย และหนังสือรับรองหัก ณ ที่จ่าย
 - ใบส่งสินค้า และใบส่งมอบงาน ส่งครั้งเดียวหรือทยอยส่งก็ได้
 - QR พร้อมเพย์ที่ใส่ยอดให้แล้ว ในใบวางบิลและใบแจ้งหนี้ พร้อมโลโก้ธนาคารไทย 16 แห่ง
 - รูปแบบเอกสาร 3 แบบ ภาษาไทยหรืออังกฤษ ใส่โลโก้ ลายเซ็น และตราประทับได้
@@ -195,9 +197,9 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 
 ### จากใบเสนอราคาจนได้รับเงิน ใน 7 ขั้นตอน
 
-**1. ตั้งค่ากิจการ** ใส่ชื่อของคุณ ช่องอื่นไม่บังคับ กด **ถัดไป** เพื่อใส่โลโก้ บัญชีธนาคาร และตั้งค่าสำรองข้อมูล
+**1. ตั้งค่ากิจการ** ใส่ชื่อของคุณ ช่องอื่นไม่บังคับ กด **ถัดไป** เพื่อเลือกประเภทกิจการ ใส่โลโก้ บัญชีธนาคาร และตั้งค่าสำรองข้อมูล
 
-**2. เริ่มใบเสนอราคา** ที่หน้ารวม กด **+ ใบเสนอราคา**
+**2. เริ่มใบเสนอราคา** กด **+ สร้างเอกสาร** แล้วเลือก **ใบเสนอราคา**
 
 **3. กรอกข้อมูล** เลือกหรือพิมพ์ชื่อลูกค้า ใส่รายการและราคา แล้วกด **บันทึก** ตัวอย่างด้านขวาเปลี่ยนตามที่พิมพ์
 
