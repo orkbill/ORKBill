@@ -39,7 +39,7 @@ You type the customer and the items once. Each next document is made from the on
 - Anyone who now makes invoices in Word or Excel and wants to see what is unpaid
 
 **Not a fit, for now**
-- Businesses that must issue Thai tax invoices (ใบกำกับภาษี): ORKBill does not make them
+- VAT-registered businesses with VAT 0% or VAT-exempt sales, or that need e-Tax Invoice (ordinary Thai tax invoices work from V2.10 on)
 - Teams that need to work on the same data at the same time
 - Anyone who needs full accounting, stock, payroll or a cash register
 - Mac, Linux and phones: ORKBill runs on Windows only
@@ -163,7 +163,7 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 - คนที่ยังทำใบแจ้งหนี้ใน Word หรือ Excel และอยากเห็นว่ามียอดไหนค้างอยู่
 
 **ยังไม่เหมาะกับ**
-- กิจการที่ต้องออกใบกำกับภาษี เพราะ ORKBill ยังออกไม่ได้
+- กิจการที่จด VAT และมียอดขาย VAT 0% หรือยกเว้น VAT หรือต้องใช้ e-Tax Invoice (ใบกำกับภาษีทั่วไปออกได้ตั้งแต่ V2.10)
 - ทีมที่ต้องใช้ข้อมูลชุดเดียวกันพร้อมกันหลายคน
 - คนที่ต้องการระบบบัญชีเต็มรูปแบบ สต็อก เงินเดือน หรือเครื่องคิดเงินหน้าร้าน
 - Mac, Linux และมือถือ เพราะใช้ได้บน Windows เท่านั้น
