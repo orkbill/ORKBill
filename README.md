@@ -52,6 +52,8 @@ You type the customer and the items once. Each next document is made from the on
 | ![Three document styles](images/showcase-3-documents.png) | ![Statistics](images/showcase-4-statistics.png) |
 
 - Quotations, billing notes, invoices and receipts
+- Two in one when it fits: invoice / billing note, invoice / receipt, and receipt / tax invoice
+- The customer’s PO number on your documents, with the PO file attached to the invoice
 - Thai tax invoices, credit notes and debit notes for VAT-registered businesses; purchase orders, payment vouchers and withholding tax certificates
 - Delivery notes for goods, and work delivery notes for freelance work, in one or several deliveries
 - PromptPay QR with the amount filled in, on billing notes and invoices, and the logos of 16 Thai banks
@@ -172,6 +174,8 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 ## ทำอะไรได้บ้าง
 
 - ใบเสนอราคา ใบวางบิล ใบแจ้งหนี้ และใบเสร็จ
+- รวม 2 ใบเป็นใบเดียวได้: ใบแจ้งหนี้ / ใบวางบิล ใบแจ้งหนี้ / ใบเสร็จรับเงิน และใบเสร็จรับเงิน / ใบกำกับภาษี
+- ใส่เลขที่ PO ของลูกค้า และแนบไฟล์ PO ไปกับใบแจ้งหนี้
 - ใบกำกับภาษี ใบลดหนี้ และใบเพิ่มหนี้ สำหรับกิจการที่จด VAT พร้อมใบสั่งซื้อ ใบสำคัญจ่าย และหนังสือรับรองหัก ณ ที่จ่าย
 - ใบส่งสินค้า และใบส่งมอบงาน ส่งครั้งเดียวหรือทยอยส่งก็ได้
 - QR พร้อมเพย์ที่ใส่ยอดให้แล้ว ในใบวางบิลและใบแจ้งหนี้ พร้อมโลโก้ธนาคารไทย 16 แห่ง
@@ -224,7 +228,7 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 - ข้อมูลทั้งหมดเก็บที่ `Documents\ORKBill\Data` ในเครื่องของคุณ ถ้า Windows ซิงก์โฟลเดอร์ Documents กับ OneDrive โฟลเดอร์นี้จะถูกซิงก์ด้วย
 - เปิดการสำรองข้อมูลได้ใน **ตั้งค่า** แล้วเลือกโฟลเดอร์ เช่น ไดรฟ์อื่นหรือโฟลเดอร์คลาวด์
 - เปลี่ยนคอมหรือลง Windows ใหม่ เปิด ORKBill แล้วกด **กู้คืนข้อมูล** ในหน้าตั้งค่าเริ่มต้น แล้วเลือกไฟล์สำรองที่วันที่ล่าสุด
-- อัปเดตโดยกด **ตั้งค่า → โปรแกรม → เช็คเวอร์ชันใหม่** แล้วกด **อัปเดตเลย** ข้อมูลยังอยู่ครบ ถ้าใช้ V2.01 หรือเก่ากว่า ครั้งนี้ให้เอาไฟล์ใหม่ไปแทนไฟล์เดิมก่อน หลังจากนั้นกดปุ่มได้เลย
+- อัปเดตโดยกด **ตั้งค่า → โปรแกรม → เช็กเวอร์ชันใหม่** แล้วกด **อัปเดตเลย** ข้อมูลยังอยู่ครบ ถ้าใช้ V2.01 หรือเก่ากว่า ครั้งนี้ให้เอาไฟล์ใหม่ไปแทนไฟล์เดิมก่อน หลังจากนั้นกดปุ่มได้เลย
 - ORKBill ใช้งานแบบออฟไลน์ได้ จะต่ออินเทอร์เน็ตเฉพาะเรื่องที่จำเป็น เช่น ดึงอัตราแลกเปลี่ยนของเอกสารสกุลเงินต่างประเทศ หรือตรวจหาเวอร์ชันใหม่เมื่อคุณกดปุ่ม
 - ตรวจยอดเงินและภาษีก่อนส่งเอกสารทุกครั้ง ORKBill ช่วยเรื่องงานเอกสาร ไม่ใช่คำแนะนำด้านภาษี
 
