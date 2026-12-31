@@ -63,7 +63,8 @@ You type the customer and the items once. Each next document is made from the on
 - Baht, US dollars, euros and pounds; income in other currencies is also shown in baht
 - Receivables, revenue, work in hand and win rate at a glance, for each business on its own if you like
 - Export your income to a CSV file for Excel, by year and by business
-- Contact book and item catalog, so you do not type things twice
+- Contact book and item catalog with folders, so you do not type things twice
+- Purchases linked to the sales job they were bought for
 - Backup to a folder you choose, and an optional PIN lock
 - Update inside the app with one button
 
@@ -185,7 +186,8 @@ ORKBill เกิดมาเพื่อทำให้ครึ่งหลั
 - เงินบาท ดอลลาร์สหรัฐ ยูโร และปอนด์ รายได้สกุลอื่นแปลงเป็นเงินบาทให้ด้วย
 - ดูยอดค้างรับ รายได้ งานในมือ และอัตราปิดงานได้ทันที แยกทีละกิจการได้
 - ส่งออกรายได้เป็นไฟล์ CSV เปิดใน Excel ได้ เลือกปีและกิจการได้
-- สมุดรายชื่อและรายการสินค้า ไม่ต้องพิมพ์ซ้ำ
+- สมุดรายชื่อและรายการสินค้าแบบแบ่งโฟลเดอร์ ไม่ต้องพิมพ์ซ้ำ
+- เอกสารซื้อเชื่อมกับงานขายที่ซื้อให้ได้
 - สำรองข้อมูลไปยังโฟลเดอร์ที่เลือก และล็อกด้วย PIN ได้
 - อัปเดตในโปรแกรมได้ด้วยปุ่มเดียว
 
